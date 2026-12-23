@@ -1,0 +1,3 @@
+filesystem test: This test is based on the result which returns from a 'stat' system call. The program verifies that if the file is empty, or if it's some sort of special file. This test causes the file type to be printed.
+magic test: These tests are used to check for files with data in particular fixed formats.
+language test: This test search for particular strings which can appear anywhere in the first few blocks of a file.
